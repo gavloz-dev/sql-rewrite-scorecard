@@ -352,7 +352,8 @@ def check_rule10_self_equality(
                 reason=reason,
                 query=stmt_sql,
                 rule="rule10",
-                lean_theorem=theorem,
+                lean_theorem=theorem if comp[1] == "=" else "",
+                display_operator=comp[1],
             )
         )
     return findings
